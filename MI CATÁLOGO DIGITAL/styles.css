@@ -1,0 +1,184 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f5f7;
+    color: #222;
+}
+
+.encabezado {
+    background: #172b3a;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.encabezado h1 {
+    font-size: 34px;
+    letter-spacing: 3px;
+}
+
+.encabezado p {
+    margin-top: 10px;
+    color: #ddd;
+}
+
+.contenedor {
+    width: 90%;
+    max-width: 1150px;
+    margin: 40px auto;
+}
+
+.presentacion {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.presentacion h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+#buscador {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto 35px;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.productos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.producto {
+    background: white;
+    border-radius: 12px;
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+}
+
+.producto img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.producto h3 {
+    margin-bottom: 10px;
+}
+
+.precio {
+    color: #16804a;
+    font-size: 21px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.producto button {
+    background: #172b3a;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.producto button:hover {
+    background: #c69b55;
+}
+
+footer {
+    background: #172b3a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+}
+
+@media (max-width: 750px) {
+    .productos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .productos {
+        grid-template-columns: 1fr;
+    }
+}
+
+.miniaturas {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 12px;
+    flex-wrap: wrap;
+}
+
+.miniaturas img {
+    width: 55px;
+    height: 55px;
+    object-fit: cover;
+    border: 2px solid #ddd;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.miniaturas img:hover {
+    border-color: #c69b55;
+}
+
+/* Secciones de productos */
+
+.seccion-categoria {
+    margin-bottom: 50px;
+}
+
+.seccion-categoria h2 {
+    font-size: 25px;
+    color: #172b3a;
+    border-bottom: 2px solid #c69b55;
+    padding-bottom: 12px;
+    margin-bottom: 25px;
+}
+
+/* Cuadricula de cada categoria */
+
+.seccion-categoria .productos {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* Adaptacion para celulares */
+
+@media (max-width: 750px) {
+    .seccion-categoria .productos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 480px) {
+    .seccion-categoria .productos {
+        grid-template-columns: 1fr;
+    }
+}
+@media (max-width: 480px) {
+    .seccion-categoria .productos {
+        grid-template-columns: 1fr;
+    }
+}
