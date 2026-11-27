@@ -54,6 +54,21 @@ const productos = [
         ]
         
     },
+     {
+        nombre: "Labial Coreano 2 en 1",
+        categoria: "Labiales Coreanos",
+        precio: 10,
+        imagenes: [
+        "imagenes/Labial 2en1/labial2en11.png",
+        "imagenes/Labial 2en1/labial2en12.png",
+        "imagenes/Labial 2en1/labial2en13.png",
+        "imagenes/Labial 2en1/labial2en14.png",
+        "imagenes/Labial 2en1/labial2en15.png",
+      
+        
+        ]
+        
+    },
     {
         nombre: "Pestañas Coreanas",
         categoria: "Pestañas",
